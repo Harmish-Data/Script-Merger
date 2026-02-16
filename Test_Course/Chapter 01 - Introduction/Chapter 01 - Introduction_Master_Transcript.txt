@@ -1,0 +1,14 @@
+
+================================================================================
+video1.txt
+================================================================================
+Welcome to the course introduction!
+This is the first video in our series.
+We will cover all the basics you need to know.
+
+================================================================================
+video2.srt
+================================================================================
+Hello everyone, welcome back to the channel.
+Today we're going to learn about databases.
+This is going to be an exciting journey.
